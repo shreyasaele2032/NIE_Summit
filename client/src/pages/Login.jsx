@@ -45,7 +45,7 @@ export default function Login() {
           className="w-full mb-6 p-2 border rounded"
         />
 
-        {/* Password Label */}
+    
         <label className="block mb-1 font-medium">
           Password
         </label>
@@ -57,7 +57,7 @@ export default function Login() {
           className="w-full mb-12 p-2 border rounded"
         />
 
-        {/* Login Button */}
+     
         <button
           onClick={handleLogin}
           className="w-full bg-black text-white p-2 rounded hover:bg-gray-800"

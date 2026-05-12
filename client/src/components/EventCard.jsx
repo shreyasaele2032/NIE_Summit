@@ -23,7 +23,7 @@ export default function EventCard({ event }) {
                  transition-all duration-300"
     >
 
-      {/* CLUB NAME ADDED HERE */}
+      
       <p className="text-sm text-yellow-400 font-semibold mb-2 uppercase tracking-wide">
         🏷️ {event.club}
       </p>

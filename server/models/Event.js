@@ -31,7 +31,7 @@ const eventSchema = new mongoose.Schema({
     required: true,
   },
 
-  // 🔥 ADD THIS (for Google Form redirect)
+ 
   googleFormLink: {
     type: String,
     default: "",

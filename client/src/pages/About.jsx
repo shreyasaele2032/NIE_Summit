@@ -28,7 +28,7 @@ export default function About() {
   return (
     <div className="min-h-screen bg-white flex flex-col items-center px-6 py-8">
 
-      {/* 🔥 TOP WEBSITE CONTENT SECTION */}
+      
       <div className="text-center max-w-4xl mb-6">
 
         <h1 className="text-5xl font-bold text-black mb-6">
@@ -45,7 +45,7 @@ export default function About() {
 
       </div>
 
-      {/* Frosted Glass Card */}
+      
       <div className="backdrop-blur-2xl bg-white 
                        rounded-3xl py-4 max-w-5xl w-full text-center">
 
@@ -53,13 +53,12 @@ export default function About() {
           About Us
         </h1>
 
-        {/* Images Section */}
+      
         <div
           ref={sectionRef}
           className="flex flex-col md:flex-row justify-center items-stretch gap-12"
         >
 
-          {/* Card 1 */}
           <div
             className={`flex flex-col items-center backdrop-blur-xl bg-white
             rounded-2xl p-6 w-72 transition-all duration-700
@@ -83,7 +82,7 @@ export default function About() {
             </h2>
           </div>
 
-          {/* Card 2 */}
+       
           <div
             className={`flex flex-col items-center backdrop-blur-xl bg-white
             rounded-2xl p-6 w-72 transition-all duration-700 delay-200

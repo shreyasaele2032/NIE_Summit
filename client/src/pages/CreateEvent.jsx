@@ -110,7 +110,6 @@ export default function CreateEvent() {
           required
         />
 
-        {/* 🔥 ADD GOOGLE FORM LINK INPUT */}
         <input
           name="googleFormLink"
           placeholder="Google Form Link"

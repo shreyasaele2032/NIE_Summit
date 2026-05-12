@@ -1,6 +1,6 @@
 const Event = require("../models/Event");
 
-// CREATE EVENT
+
 exports.createEvent = async (req, res) => {
   try {
     console.log("REQ BODY:", req.body); // 🔥 DEBUG
@@ -23,7 +23,7 @@ exports.createEvent = async (req, res) => {
   }
 };
 
-// GET EVENTS
+
 exports.getEvents = async (req, res) => {
   try {
     const events = await Event.find().sort({ date: 1 });

@@ -5,10 +5,10 @@ const {
 } = require("../controllers/eventController");
 const protect = require("../middleware/authMiddleware");
 
-// 🔓 Anyone logged in can view events
+
 router.get("/", getEvents);
 
-// 🔐 Only Club Leads can create events
+
 router.post("/", protect, async (req, res, next) => {
   try {
     if (req.user.role !== "lead") {
@@ -17,7 +17,7 @@ router.post("/", protect, async (req, res, next) => {
       });
     }
 
-    // If role is lead → proceed to controller
+  
     return createEvent(req, res);
 
   } catch (error) {

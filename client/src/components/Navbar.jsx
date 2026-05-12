@@ -24,7 +24,7 @@ export default function Navbar() {
  
           
 
-          {/* 🔹 About Us (Visible to Everyone) */}
+          
           <Link to="/about" className="hover:text-gray-600 font-bold text-xl">
             About Us
           </Link>
@@ -35,7 +35,7 @@ export default function Navbar() {
                 Dashboard
               </Link>
 
-              {/* 🔥 Only Club Lead can see */}
+              
               {role === "lead" && (
                 <Link to="/create" className="hover:text-gray-600 font-bold text-xl">
                   Create Event

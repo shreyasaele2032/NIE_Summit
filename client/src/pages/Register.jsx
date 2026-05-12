@@ -41,7 +41,7 @@ export default function Register() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
 
-      {/* TOP TEXT SECTION */}
+     
       <div className="text-center mt-10 mb-6 flex flex-col items-center">
 
         <div className="text-4xl animate-bounce mb-2">
@@ -57,7 +57,7 @@ export default function Register() {
         </h2>
       </div>
 
-      {/* FORM SECTION */}
+     
       <div className="flex items-center justify-center flex-6 mb-15">
 
         <form
