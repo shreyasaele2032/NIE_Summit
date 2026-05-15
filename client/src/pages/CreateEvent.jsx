@@ -35,24 +35,24 @@ export default function CreateEvent() {
     const token = localStorage.getItem("token");
 
     await axios.post(
-      "http://localhost:5000/api/events",
+      "http://localhost:5005/api/events",
       formData,
       {
         headers: { Authorization: `Bearer ${token}` },
       }
     );
 
-    navigate("/dashboard");
+    navigate("/events");
   };
 
   return (
     <div className="min-h-screen flex items-center justify-center relative overflow-hidden bg-gradient-to-br from-black via-gray-800 to-white">
 
-      {/* Background Glow */}
+     
       <div className="absolute w-96 h-96 bg-gray-500/20 rounded-full blur-3xl top-10 left-10 animate-pulse"></div>
       <div className="absolute w-96 h-96 bg-white/20 rounded-full blur-3xl bottom-10 right-10 animate-pulse"></div>
 
-      {/* Form Card */}
+   
       <form
         onSubmit={handleSubmit}
         className="backdrop-blur-xl bg-white/10 border border-gray-400/40 shadow-2xl rounded-2xl p-8 w-96 z-10"
@@ -112,7 +112,7 @@ export default function CreateEvent() {
 
         <input
           name="googleFormLink"
-          placeholder="Google Form Link"
+          placeholder="Google Form or Website Link"
           value={formData.googleFormLink} 
           onChange={handleChange}
           className="w-full mb-5 p-3 rounded-lg bg-gray-200 text-black"

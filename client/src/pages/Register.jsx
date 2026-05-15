@@ -22,14 +22,23 @@ export default function Register() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
+   
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@gmail\.com$/;
+
+    if (!emailRegex.test(formData.email)) {
+      alert("Please enter a valid email address");
+      return;
+    }
+
     try {
       await axios.post(
-        "http://localhost:5003/api/auth/register", // ✅ FIXED PORT
+        "http://localhost:5005/api/auth/register",
         formData
       );
 
       alert("Registration Successful!");
-      navigate("/");
+      navigate("/login");
+
     } catch (error) {
       console.log("REGISTER ERROR:", error.response?.data);
       console.log("FULL ERROR:", error);
@@ -41,7 +50,6 @@ export default function Register() {
   return (
     <div className="min-h-screen flex flex-col bg-white">
 
-     
       <div className="text-center mt-10 mb-6 flex flex-col items-center">
 
         <div className="text-4xl animate-bounce mb-2">
@@ -49,7 +57,7 @@ export default function Register() {
         </div>
 
         <h2 className="text-5xl font-semibold text-gray-800">
-          WELCOME TO NIE SUMMIT
+          WELCOME TO REGISTRATION PORTAL
         </h2>
 
         <h2 className="text-2xl font-semibold text-gray-500 mt-4">
@@ -57,7 +65,6 @@ export default function Register() {
         </h2>
       </div>
 
-     
       <div className="flex items-center justify-center flex-6 mb-15">
 
         <form
@@ -113,7 +120,7 @@ export default function Register() {
 
           <p className="text-sm mt-4 text-center">
             Already have an account?{" "}
-            <Link to="/" className="text-blue-600">
+            <Link to="/login" className="text-blue-600">
               Login
             </Link>
           </p>

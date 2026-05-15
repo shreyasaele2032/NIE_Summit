@@ -16,30 +16,43 @@ export default function Navbar() {
 
       <div className="flex justify-between items-center">
 
-        <Link to="/dashboard" className="text-xl font-semibold">
-          
+   
+        <Link to="/" className="text-xl font-bold">
+          NIE Summit
         </Link>
 
         <div className="space-x-6 flex items-center">
- 
-          
 
-          
-          <Link to="/about" className="hover:text-gray-600 font-bold text-xl">
+     
+          <Link to="/" className="hover:text-gray-600 font-bold text-lg">
+            Home
+          </Link>
+
+          <Link to="/about" className="hover:text-gray-600 font-bold text-lg">
             About Us
           </Link>
 
           {token && (
             <>
-              <Link to="/dashboard" className="hover:text-gray-600 font-bold text-xl">
-                Dashboard
+              <Link to="/events" className="hover:text-gray-600 font-bold text-lg">
+                Events
               </Link>
 
-              
+              <Link to="/recruitment" className="hover:text-gray-600 font-bold text-lg">
+                Recruitments
+              </Link>
+
+           
               {role === "lead" && (
-                <Link to="/create" className="hover:text-gray-600 font-bold text-xl">
-                  Create Event
-                </Link>
+                <>
+                  <Link to="/create" className="hover:text-gray-600 font-bold text-lg">
+                    Create Event
+                  </Link>
+
+                  <Link to="/create-recruitment" className="hover:text-gray-600 font-bold text-lg">
+                    Create Recruitment
+                  </Link>
+                </>
               )}
 
               <button
@@ -53,20 +66,18 @@ export default function Navbar() {
 
           {!token && (
             <>
-              <Link to="/" className="hover:text-gray-600 font-bold text-xl">
+              <Link to="/login" className="hover:text-gray-600 font-bold text-lg">
                 Login
               </Link>
 
-              <Link to="/register" className="hover:text-gray-600 font-bold text-xl">
+              <Link to="/register" className="hover:text-gray-600 font-bold text-lg">
                 Register
               </Link>
             </>
           )}
 
         </div>
-
       </div>
-
     </nav>
   );
 }

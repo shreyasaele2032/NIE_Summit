@@ -6,21 +6,21 @@ export default function Dashboard() {
   const [events, setEvents] = useState([]);
 
   useEffect(() => {
-    axios.get("http://localhost:5000/api/events")
+    axios.get("http://localhost:5005/api/events")
       .then(res => setEvents(res.data));
   }, []);
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-100 via-white to-gray-200 p-10">
 
-      {/* Header */}
+     
       <div className="text-center mb-10">
         <h1 className="text-4xl font-bold text-gray-800">
           Upcoming Events
         </h1>
       </div>
 
-      {/* Event Grid */}
+     
       {events.length === 0 ? (
         <div className="text-center text-gray-500 text-lg">
           No events available.

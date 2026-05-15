@@ -24,12 +24,12 @@ export default function EventCard({ event }) {
     >
 
       
-      <p className="text-sm text-yellow-400 font-semibold mb-2 uppercase tracking-wide">
+      <p className="text-3xl text-yellow-400 font-bold mb-2 uppercase tracking-wide">
         🏷️ {event.club}
       </p>
 
-      <h3 className="text-2xl font-bold mb-3">
-        {event.title}
+      <h3 className="text-xl font-bold mb-3">
+        Title :{event.title}
       </h3>
 
       <p className="text-gray-300 mb-4 leading-relaxed">

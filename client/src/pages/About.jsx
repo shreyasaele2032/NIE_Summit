@@ -31,17 +31,7 @@ export default function About() {
       
       <div className="text-center max-w-4xl mb-6">
 
-        <h1 className="text-5xl font-bold text-black mb-6">
-          Motive Of NIE Summit
-        </h1>
-
-        <p className="text-lg text-black leading-relaxed ">
-          NIE Summit is a centralized platform designed to connect all clubs
-          and students of our college.It is designed to help club members and club leads by reducing manual work. Here you can explore upcoming events,
-          stay updated with club activities, and manage event information
-          efficiently. Our goal is to improve communication between club
-          leads and students using a modern digital system.
-        </p>
+        
 
       </div>
 
@@ -52,6 +42,9 @@ export default function About() {
         <h1 className="text-4xl text-black font-bold mb-3">
           About Us
         </h1>
+        <br/>
+
+        <p className="text-gray-800 font-bold mb-6"> Developed in 2026 • Built for college club management • Designed as a full stack MERN project. </p>
 
       
         <div
@@ -73,37 +66,21 @@ export default function About() {
               Shreyas A S
             </h1>
 
-            <h2 className="text-gray-700 leading-relaxed">
+            <h2 className="text-gray-600 leading-relaxed font-bold">
               ISE-C 4th Sem
               <br />
               Technical Core Member at
               <br />
               The Byte Club NIE
             </h2>
-          </div>
+            <br/>
+            <span className="text-1xl text-black font-bold">
+    Design • Develop • Deploy
+  </span>
+          
 
        
-          <div
-            className={`flex flex-col items-center backdrop-blur-xl bg-white
-            rounded-2xl p-6 w-72 transition-all duration-700 delay-200
-            ${visible ? "opacity-100 scale-100" : "opacity-0 scale-75"}`}
-          >
-            <img
-              src="/images/image2.jpg"
-              className="w-48 h-48 rounded-full object-cover mb-4"
-            />
-
-            <h1 className="text-black font-bold text-2xl mb-2 whitespace-nowrap">
-              Sreerangan Sreeraman
-            </h1>
-
-            <h2 className="text-gray-800 leading-relaxed">
-              ISE-C 4th Sem
-              <br />
-              Creativity, Marketing and Sponsorship Lead at
-              <br />
-              The Anveshan NIE
-            </h2>
+          
           </div>
 
         </div>

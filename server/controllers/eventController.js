@@ -3,7 +3,7 @@ const Event = require("../models/Event");
 
 exports.createEvent = async (req, res) => {
   try {
-    console.log("REQ BODY:", req.body); // 🔥 DEBUG
+    console.log("REQ BODY:", req.body); 
 
     const event = await Event.create({
       title: req.body.title,
