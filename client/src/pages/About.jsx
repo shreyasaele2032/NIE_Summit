@@ -40,7 +40,7 @@ export default function About() {
                        rounded-3xl py-4 max-w-5xl w-full text-center">
 
         <h1 className="text-4xl text-black font-bold mb-3">
-          About Us
+          About Me
         </h1>
         <br/>
 

@@ -32,8 +32,8 @@ export default function EventCard({ event }) {
         Title :{event.title}
       </h3>
 
-      <p className="text-gray-300 mb-4 leading-relaxed">
-        {event.description}
+      <p className="text-white mb-4 leading-relaxed font-bold">
+        Description: {event.description}
       </p>
 
       <div className="flex justify-between items-center">

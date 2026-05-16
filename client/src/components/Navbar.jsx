@@ -29,7 +29,7 @@ export default function Navbar() {
           </Link>
 
           <Link to="/about" className="hover:text-gray-600 font-bold text-lg">
-            About Us
+            About 
           </Link>
 
           {token && (
