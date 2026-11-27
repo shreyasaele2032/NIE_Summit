@@ -48,7 +48,7 @@ export default function Home() {
       name: "HORTIX Club NIE",
       logo: "/hortix.png",
       description:
-        "Agri • Sustainability • Technology Focused on real-world problem solving.The platform aims to promote sustainable practices, agricultural advancements, and interdisciplinary collaboration to create meaningful impact in society.,NIE Mysuru"
+        "Agri • Sustainability • Technology Focused on real world problem solving.The platform aims to promote sustainable practices, agricultural advancements, and interdisciplinary collaboration to create meaningful impact in society.,NIE Mysuru"
     },
     {
       name: "The 4th Wall NIE",

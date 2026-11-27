@@ -40,7 +40,7 @@ export default function About() {
                        rounded-3xl py-4 max-w-5xl w-full text-center">
 
         <h1 className="text-4xl text-black font-bold mb-3">
-          About Me
+          About Us
         </h1>
         <br/>
 
@@ -66,7 +66,7 @@ export default function About() {
               Shreyas A S
             </h1>
 
-            <h2 className="text-gray-600 leading-relaxed font-bold">
+            <h2 className="text-black leading-relaxed font-bold">
               ISE-C 4th Sem
               <br />
               Technical Core Member at
@@ -77,10 +77,34 @@ export default function About() {
             <span className="text-1xl text-black font-bold">
     Design • Develop • Deploy
   </span>
-          
+          </div>
 
        
-          
+          <div
+            className={`flex flex-col items-center backdrop-blur-xl bg-white
+            rounded-2xl p-6 w-72 transition-all duration-700 delay-200
+            ${visible ? "opacity-100 scale-100" : "opacity-0 scale-75"}`}
+          >
+            <img
+              src="/images/image2.jpg"
+              className="w-48 h-48 rounded-full object-cover mb-4"
+            />
+
+            <h1 className="text-black font-bold text-2xl mb-2 whitespace-nowrap">
+              Sreerangan Sreeraman
+            </h1>
+
+            <h2 className="text-gray-800 leading-relaxed font-bold">
+              ISE-C 4th Sem
+              <br />
+              Creativity, Marketing and Sponsorship Lead at
+              <br />
+              Aerotantrix NIE
+            </h2>
+            <br/>
+                <span className="text-1xl text-black font-bold">
+    OneCampus • OnePlatform • EveryEvent
+  </span>
           </div>
 
         </div>
